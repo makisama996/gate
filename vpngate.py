@@ -62,6 +62,7 @@ DEFAULT_EDGE_HOSTS = [
     "cf.nyanya.moe:443",
     "cdn.204910.best:443",
     "cdn.ctn32.us.kg:443",
+    "yg6.ygkkk.dpdns.org",
     "172.64.229.6:443",
     "172.64.229.155:443",
     "172.64.229.211:443",
